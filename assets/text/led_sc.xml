@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<config>
+		<tc_led_mode1>随波逐流</tc_led_mode1>
+		<tc_led_mode2>涟漪扩散</tc_led_mode2>
+		<tc_led_mode3>旋转风车</tc_led_mode3>
+		<tc_led_mode4>正弦光波</tc_led_mode4>
+		<tc_led_mode5>彩虹轮盘</tc_led_mode5>
+		<tc_led_mode6>繁星点点</tc_led_mode6>
+		<tc_led_mode7>层层堆叠</tc_led_mode7>
+		<tc_led_mode8>花开富贵</tc_led_mode8>
+		<tc_led_mode9>跑马</tc_led_mode9>
+		<tc_led_mode10>旋转风暴</tc_led_mode10>
+		<tc_led_mode11>蛇形跑马</tc_led_mode11>
+		<tc_led_mode12>川流不息</tc_led_mode12>
+		<tc_led_mode13>斜拉变换</tc_led_mode13>
+		<tc_led_mode14>自定义</tc_led_mode14>
+		<tc_led_mode15>流光溢彩</tc_led_mode15>
+		<tc_led_mode16>流光</tc_led_mode16>
+		<tc_led_mode17>常亮</tc_led_mode17>
+		<tc_led_mode18>呼吸</tc_led_mode18>
+		<tc_led_mode19>霓虹</tc_led_mode19>
+		<tc_led_mode20>踏雪无痕</tc_led_mode20>
+		<tc_led_mode21>一触即发</tc_led_mode21>
+
+		<tc_led1>常亮</tc_led1>
+		<tc_led2>指点江山</tc_led2>
+		<tc_led3>呼吸</tc_led3>
+		<tc_led4>随按随灭</tc_led4>
+		<tc_led5>随波逐流 </tc_led5>
+		<tc_led6>流光</tc_led6>
+		<tc_led7>流光溢彩</tc_led7>
+		<tc_led8>滴水涟漪</tc_led8>
+		<tc_led9>点彩夺目</tc_led9>
+		<tc_led10>一触即发</tc_led10>
+		<tc_led11>踏雪无痕</tc_led11>
+		<tc_led12>按键涟漪</tc_led12>
+		<tc_led13>花开富贵</tc_led13>
+		<tc_led14>跑马灯效</tc_led14>
+		<tc_led15>旋转风暴</tc_led15>
+		<tc_led16>蛇形跑马</tc_led16>
+		<tc_led17>繁星点点</tc_led17>
+		<tc_led18>川流不息</tc_led18>
+		<tc_led19>斜拉变幻</tc_led19>
+		<tc_led20>正弦光波</tc_led20>
+
+		<tc_eft1>常亮模式 </tc_eft1>
+		<tc_eft2>呼吸模式 </tc_eft2>
+		<tc_eft3>梦幻彩虹 </tc_eft3>
+		<tc_eft4>一触即发 </tc_eft4>
+		<tc_eft5>雨中漫步</tc_eft5>
+		<tc_eft6>彩虹轮盘</tc_eft6>
+		<tc_eft7>涟漪扩散</tc_eft7>
+		<tc_eft8>繁星点点</tc_eft8>
+		<tc_eft9>踏雪无痕</tc_eft9>
+		<tc_eft10>川流不息</tc_eft10>
+		<tc_eft11>随波逐流</tc_eft11>
+		<tc_eft12>如影随形</tc_eft12>
+		<tc_eft13>正弦光波</tc_eft13>
+		<tc_eft14>左右扫描</tc_eft14>
+		<tc_eft15>旋转风车</tc_eft15>
+		<tc_eft16>七彩瀑布</tc_eft16>
+		<tc_eft17>花开富贵</tc_eft17>
+		<tc_eft18>自定义模式</tc_eft18>
+		<tc_eft19>关闭</tc_eft19>
+	</config>
+</root>

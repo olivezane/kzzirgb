@@ -1,0 +1,4 @@
+ctrl,win:shift,alt:caps,z:tab,a,x:esc,q,s,c:,1,w,d,v
+space:v,b,n,m,<:g,h,j,k:y,u,i:7,8
+right:pgdn,down:pgup,up,left:del,enter,rshift,rctrl:|:back,],',?,fn
+

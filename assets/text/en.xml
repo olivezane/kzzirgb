@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<config>
+		<tc_config>Configuration</tc_config>
+		<tc_exit>Exit</tc_exit>
+		<tc_version>ver: </tc_version>
+		<tc_web></tc_web>
+		<tc_buy></tc_buy>
+		<tc_knob1>Volume</tc_knob1>
+		<tc_knob2>Keyboard brightness</tc_knob2>
+		<tc_knob3>Mouse wheel</tc_knob3>
+		<tc_knob4>Arrow keys</tc_knob4>
+
+		<tc_ok>OK</tc_ok>
+		<tc_restore>Restore</tc_restore>
+		<tc_cancel>Cancel</tc_cancel>
+		<tc_apply>Apply</tc_apply>
+		<tc_protitle>Profile</tc_protitle>
+		<tc_proname>Profile</tc_proname>
+
+		<tc_macro_stop>Stop Recording</tc_macro_stop>
+		<tc_macro_start>Recording</tc_macro_start>
+		<tc_macro_list>Macro list</tc_macro_list>
+		<tc_macro_key_list>Macro Records</tc_macro_key_list>
+		<tc_macro_auto>Recording Delay</tc_macro_auto>
+		<tc_macro_loop>Insert Event</tc_macro_loop>
+		<tc_macro_loop1>Cycles</tc_macro_loop1>
+		<tc_macro_loop2>Default Delay</tc_macro_loop2>
+		<tc_macro_loop3>Fixed Delay</tc_macro_loop3>
+		<tc_macro_msg1>ms</tc_macro_msg1>
+		<tc_macro_msg2>New Macro</tc_macro_msg2>
+		<tc_macro_msg3>Import</tc_macro_msg3>
+		<tc_macro_msg4>Export</tc_macro_msg4>
+		<tc_macro_msg5>New</tc_macro_msg5>
+		<tc_macro_msg6>Keyboard</tc_macro_msg6>
+		<tc_macro_msg7>Mouse Events</tc_macro_msg7>
+		<tc_macro_msg8>There is already a macro with the same name in this directory</tc_macro_msg8>
+		<tc_macro_msg9>Rename</tc_macro_msg9>
+		<tc_macro_msg10>Delete</tc_macro_msg10>
+		<tc_macro_msg11>Insert</tc_macro_msg11>
+		<tc_macro_msg12>Insert event before this</tc_macro_msg12>
+		<tc_macro_msg13>Insert event after this</tc_macro_msg13>
+		<tc_macro_msg14>Please enter the keys</tc_macro_msg14>
+		<tc_macro_msg15>Please enter the delay</tc_macro_msg15>
+		<tc_macro_msg16>Delay</tc_macro_msg16>
+		<tc_macro_msg17>Please stop macro recording first</tc_macro_msg17>
+		<tc_macro_msg18>The number of key is reach to the maximum value.</tc_macro_msg18>
+		<tc_macro_msg19>Save</tc_macro_msg19>
+		<tc_macro_msg20>Cycle until the key released</tc_macro_msg20>
+		<tc_macro_msg21>The maximum number of macros has been reached</tc_macro_msg21>
+		<tc_macro_msg22>Number of cycles</tc_macro_msg22>
+		<tc_macro_msg23>Cycle until key released</tc_macro_msg23>
+		<tc_macro_msg24>Cycle until key pressed</tc_macro_msg24>
+
+		<tc_PL>Play/Pause</tc_PL>
+		<tc_stop>Stop</tc_stop>
+		<tc_pre_media>Previous</tc_pre_media>
+		<tc_next_media>Next</tc_next_media>
+		<tc_vol_up>Volume up</tc_vol_up>
+		<tc_vol_dw>Volume down</tc_vol_dw>
+		<tc_mute>Mute</tc_mute>
+		<tc_briup>Screen +</tc_briup>
+		<tc_bridn>Screen -</tc_bridn>
+
+		<tc_msfun>Mouse Function</tc_msfun>
+		<tc_click>Left mouse button</tc_click>
+		<tc_menu>Right mouse button</tc_menu>
+		<tc_middle>Middle mouse button</tc_middle>
+		<tc_forward>Forward</tc_forward>
+		<tc_back>Back</tc_back>
+		<tc_scrollup>Scroll Up</tc_scrollup>
+		<tc_scrolldown>Scroll Down</tc_scrolldown>
+		<tc_mac_def>Macro Definition</tc_mac_def>
+		<tc_key_off>Disable the key</tc_key_off>
+
+		
+		<tc_kbmedia_stop>Stop</tc_kbmedia_stop>
+		<tc_kbmedia_search>Search</tc_kbmedia_search>
+		<tc_kbmedia_mail>Email</tc_kbmedia_mail>
+		<tc_kbmedia_main>Home Page</tc_kbmedia_main>
+		<tc_kbmedia_explore>Explorer</tc_kbmedia_explore>
+		<tc_kbmedia_cal>Calculator</tc_kbmedia_cal>
+		<tc_kbmedia_refresh>Refresh</tc_kbmedia_refresh>
+		<tc_kbmedia_favor>Favorites</tc_kbmedia_favor>
+		<tc_kbmedia_msel>Media Player</tc_kbmedia_msel>
+		
+		<tc_combokey>Key Combination</tc_combokey>
+		<tc_media>Multimedia</tc_media>
+		<tc_combo_tips>Please enter keystroke:</tc_combo_tips>
+
+
+		<tc_msg1>Copyright @ 2015-2020 KZZI. All Rights Reserved</tc_msg1>
+		<tc_msg2>Reset Keyboard</tc_msg2>
+		<tc_msg3>Resetting the keyboard will clear all keyboard data. Do you want to continue? </tc_msg3>
+		<tc_msg4>Reset keyboard data</tc_msg4>
+		<tc_msg5>Restore factory settings</tc_msg5>
+		<tc_msg6> Restoring factory settings will erase all data. Do you want to continue? </tc_msg6>
+		<tc_msg7>Yes</tc_msg7>
+		<tc_msg8>No</tc_msg8>
+		<tc_msg9>Default Function</tc_msg9>
+		<tc_msg10>Custom Function</tc_msg10>
+		<tc_msg11>Key Type</tc_msg11>
+		<tc_msg12>Windows Shortcut</tc_msg12>
+		<tc_msg13>The button function is not selected</tc_msg13>
+		<tc_msg14>Please enter a name</tc_msg14>
+		<tc_msg15>The device is not connected</tc_msg15>
+		<tc_msg16>Connected device</tc_msg16>
+		<tc_msg17>New real-time lighting effects</tc_msg17>
+		<tc_msg18>Default</tc_msg18>
+		<tc_msg19>FN1</tc_msg19>
+		<tc_msg20>FN2</tc_msg20>
+		<tc_msg21>Tap</tc_msg21>
+		<tc_msg22>Other</tc_msg22>
+		<tc_msg23>The device is offline and may be asleep. Please wake up the device first</tc_msg23>
+		<tc_msg24>Enable Tap</tc_msg24>
+		<tc_msg25>Please wait, synchronizing data......</tc_msg25>
+		<tc_msg26>Offline device</tc_msg26>
+		<tc_msg27>Bluetooth device</tc_msg27>
+		<tc_msg28>Please wait, searching for device</tc_msg28>
+		<tc_msg29>Setting error, device busy or wireless interference, please try again later</tc_msg29>
+
+		<tc_adv_str1>Light Brightness</tc_adv_str1>
+		<tc_adv_str2>Animation Speed</tc_adv_str2>
+		<tc_adv_str3>Select All</tc_adv_str3>
+		<tc_adv_str4>Number</tc_adv_str4>
+		<tc_adv_str5>Light Mode</tc_adv_str5>
+		<tc_adv_str6>Macro Manager</tc_adv_str6>
+		<tc_adv_str7>Light Effect mode</tc_adv_str7>
+		<tc_adv_str8>Custom Lights</tc_adv_str8>
+		<tc_adv_str9>Keyboard Settings</tc_adv_str9>
+		<tc_adv_str10>Characters</tc_adv_str10>
+		<tc_adv_str11>Modifier Key</tc_adv_str11>
+		<tc_adv_str12>Start on Boot</tc_adv_str12>
+		<tc_adv_str13>Language</tc_adv_str13>
+		<tc_adv_str14>Copy</tc_adv_str14>
+		<tc_adv_str15>Arrow Keys</tc_adv_str15>
+		<tc_adv_str16>Function Key</tc_adv_str16>
+		<tc_adv_str17>Keyboard</tc_adv_str17>
+		<tc_adv_str18>Light Color</tc_adv_str18>
+		<tc_adv_str19>Single Key</tc_adv_str19>
+		<tc_adv_str20>Color Mixing</tc_adv_str20>
+		<tc_adv_str21>Color Panel</tc_adv_str21>
+		<tc_adv_str22>Software Update</tc_adv_str22>
+		<tc_adv_str23>Sleep Time</tc_adv_str23>
+		<tc_adv_str24>Firmware Update</tc_adv_str24>
+		<tc_adv_str25>The software is currently the latest version.</tc_adv_str25>
+		<tc_adv_str26>A new version of driver is detected. Do you want to update it now？</tc_adv_str26>
+		<tc_adv_str27>Detect a New Firmware. Do You Want to Upgrade It? (Please Re-Plug the Keyboard after Upgrading)</tc_adv_str27>
+		<tc_adv_str28>min</tc_adv_str28>
+		<tc_adv_str29>No Sleep</tc_adv_str29>
+		<tc_adv_str30>Old firmware detected, Do you want to update now?</tc_adv_str30>
+		<tc_adv_str31>Downloading</tc_adv_str31>
+		<tc_adv_str32>Download error</tc_adv_str32>
+		<tc_adv_str33>No update detected.</tc_adv_str33>
+		<tc_adv_str34>The firmware is currently the latest version. Do you want to upgrade it again?</tc_adv_str34>
+		<tc_adv_str35>Automatic detection</tc_adv_str35>
+		<tc_adv_str36>Debounce</tc_adv_str36>
+		<tc_adv_str37>Office mode</tc_adv_str37>
+		<tc_adv_str38>Gaming mode</tc_adv_str38>
+		<tc_adv_str39>Wireless sleep time</tc_adv_str39>
+		<tc_adv_str40>Clear</tc_adv_str40>
+                <tc_adv_str41>Open URL</tc_adv_str41>
+                <tc_adv_str42>Please enter URL</tc_adv_str42>
+                <tc_adv_str43>Enable the trackpad (Manually open the browser if you are using a Mac system)</tc_adv_str43>
+
+		<tc_led_mode1>Neon_Stream</tc_led_mode1>
+		<tc_led_mode2>Ripples Shining</tc_led_mode2>
+		<tc_led_mode3>Rotating Windmill</tc_led_mode3>
+		<tc_led_mode4>Sine Wave</tc_led_mode4>
+		<tc_led_mode5>Rainbow Roulette</tc_led_mode5>
+		<tc_led_mode6>Stars Twinkle</tc_led_mode6>
+		<tc_led_mode7>Layer Upon Layer</tc_led_mode7>
+		<tc_led_mode8>Rich And Honored</tc_led_mode8>
+		<tc_led_mode9>Marquee Effect</tc_led_mode9>
+		<tc_led_mode10>Rotating Storm</tc_led_mode10>
+		<tc_led_mode11>Serpentine Horse Race</tc_led_mode11>
+		<tc_led_mode12>Retro_Snake</tc_led_mode12>
+		<tc_led_mode13>Diagonal Transformation</tc_led_mode13>
+		<tc_led_mode14>Customize</tc_led_mode14>
+		<tc_led_mode15>Ambilight</tc_led_mode15>
+		<tc_led_mode16>Streamer</tc_led_mode16>
+		<tc_led_mode17>Steady</tc_led_mode17>
+		<tc_led_mode18>Breathing</tc_led_mode18>
+		<tc_led_mode19>Neon</tc_led_mode19>
+		<tc_led_mode20>Shadow_Disappear</tc_led_mode20>
+		<tc_led_mode21>Flash Away</tc_led_mode21>
+
+		<tc_custom1>Static Constant Brightness</tc_custom1>
+		<tc_custom2>Starry Stars</tc_custom2>
+		<tc_custom3>Flying Snow In The Sky</tc_custom3>
+		<tc_custom4>Dynamic Breathing</tc_custom4>
+		<tc_custom5>Colorful Springs surge</tc_custom5>
+		<tc_custom6>Colorful Aspect</tc_custom6>
+		<tc_custom7>Follow The Trend</tc_custom7>
+		<tc_custom8>Peak And Loop Turn</tc_custom8>
+		<tc_custom9>Turn Off The Lights</tc_custom9>
+
+		<tc_office1>Cut</tc_office1>
+		<tc_office2>Paste</tc_office2>
+		<tc_office3>Save</tc_office3>
+		<tc_office4>Show Desktop</tc_office4>
+		<tc_office5>Lock The PC</tc_office5>
+		<tc_office6>Window Switching</tc_office6>
+		<tc_office7>Close The Window</tc_office7>
+
+
+		<tc_music1>Music</tc_music1>
+		<tc_music2>Gain factor</tc_music2>
+		<tc_music3>键盘灯光随着系统声音的节奏而改变</tc_music3>
+		<tc_music4>单色</tc_music4>
+		<tc_music5>ColorFull</tc_music5>
+		<tc_music6>ON</tc_music6>
+		<tc_music7>OFF</tc_music7>
+		<tc_music8>Efeect</tc_music8>
+		<tc_music9></tc_music9>
+		<tc_music10>Auto gain</tc_music10>
+
+		<tc_music_mode1>Efeect1</tc_music_mode1>
+		<tc_music_mode2>Efeect2</tc_music_mode2>
+		<tc_music_mode3>Efeect3</tc_music_mode3>
+		<tc_music_mode4>Efeect4</tc_music_mode4>
+		<tc_music_mode5>Efeect5</tc_music_mode5>
+		<tc_music_mode6>Efeect6</tc_music_mode6>
+		<tc_music_mode7>Efeect7</tc_music_mode7>
+		<tc_music_mode8>Efeect8</tc_music_mode8>
+		<tc_music_mode9>Efeect9</tc_music_mode9>
+		<tc_music_mode10>Efeect10</tc_music_mode10>
+
+		<tc_kbin1>Light Mode +</tc_kbin1>
+		<tc_kbin2>Light Mode -</tc_kbin2>
+		<tc_kbin3>Light Mode Loop</tc_kbin3>
+		<tc_kbin4>Mode 20</tc_kbin4>
+		<tc_kbin5>Mode 21</tc_kbin5>
+		<tc_kbin6>Mode 22</tc_kbin6>
+		<tc_kbin7>Color +</tc_kbin7>
+		<tc_kbin8>Color -</tc_kbin8>
+		<tc_kbin9>Color Loop</tc_kbin9>
+		<tc_kbin10>Brightness +</tc_kbin10>
+		<tc_kbin11>Brightness -</tc_kbin11>
+		<tc_kbin12>Brightness Loop</tc_kbin12>
+		<tc_kbin13>Speed +</tc_kbin13>
+		<tc_kbin14>Speed -</tc_kbin14>
+		<tc_kbin15>Speed Loop</tc_kbin15>
+		<tc_kbin16>SWAD</tc_kbin16>
+		<tc_kbin17>Lock Win</tc_kbin17>
+		<tc_kbin18>Reset</tc_kbin18>
+		<tc_kbin19>Windows Layout</tc_kbin19>
+		<tc_kbin20>Mac Layout</tc_kbin20>
+		<tc_kbin21>LED Record</tc_kbin21>
+
+		<tc_screen1>Place the portion of the image to be displayed in the transparent area</tc_screen1>
+		<tc_screen2>Left click drag layer, scroll wheel to zoom layer</tc_screen2>
+		<tc_screen3>The number of frames exceeds the maximum value. Please select the frame to start playing</tc_screen3>
+		<tc_screen4>Screen preview</tc_screen4>
+		<tc_screen5>Frame List</tc_screen5>
+		<tc_screen6>Apply to all frames</tc_screen6>
+		<tc_screen7>Load</tc_screen7>
+		<tc_screen8>Add Layer</tc_screen8>
+		<tc_screen9>Save</tc_screen9>
+		<tc_screen10>Undo</tc_screen10>
+		<tc_screen11>Screen size</tc_screen11>
+		<tc_screen12>Apply</tc_screen12>
+		<tc_screen13>The maximum number of frames has been reached</tc_screen13>
+		<tc_screen14>New</tc_screen14>
+		<tc_screen15>Import</tc_screen15>
+		<tc_screen16>Playback interval（ms）</tc_screen16>
+		<tc_screen17>Please pause playback first</tc_screen17>
+		<tc_screen18>frames</tc_screen18>
+		<tc_screen19>Image transfer not supported during wireless connection, please connect to USB</tc_screen19>
+		<tc_screen20>Left</tc_screen20>
+		<tc_screen21>Right</tc_screen21>
+	</config>
+</root>

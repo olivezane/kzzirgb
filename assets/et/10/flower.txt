@@ -1,0 +1,10 @@
+;每一行是一个按键单元，文件必须以ansi格式保存，按键名称不区分大小写
+y
+6,t,g,h,u,7
+5,r,f,v,b,n,m,k,i,8
+4,e,d,c,space,<,l,o,9
+3,w,s,x,>,;,p,0
+2,q,a,z,alt,ralt,?,',[,-
+;1,win,app,],=
+;tab,caps,shift,rshift,enter,|
+

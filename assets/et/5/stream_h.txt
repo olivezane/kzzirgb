@@ -1,0 +1,16 @@
+;每一行是一个按键单元，文件必须以ansi格式保存，按键名称不区分大小写
+esc,~,tab,caps,shift,ctrl,win,k45
+f1,1,Q,A,Z,alt
+f2,2,W,S,X
+f3,3,E,D,C
+F4,4,R,F,V
+F5,5,T,G,B,space
+F6,6,Y,H,N
+F7,7,U,J,M
+f8,8,I,K,<,ralt
+f9,9,O,L,>,fn
+f10,0,P,;,?
+f11,-,[,',RCtrl
+f12,=,],RShift,left
+print,pause,back,|,enter,up,down
+del,home,end,pgup,pgdn,right

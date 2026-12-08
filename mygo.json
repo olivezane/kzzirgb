@@ -1,0 +1,9 @@
+{
+  "name": "kzzirgb",
+  "identifier": "com.kzzirgb.driver",
+  "version": "0.1.0",
+  "out": "build",
+  "windows": {
+    "displayName": "KZZI RGB 键盘"
+  }
+}

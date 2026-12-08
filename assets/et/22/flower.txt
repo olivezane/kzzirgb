@@ -1,0 +1,8 @@
+U
+7,8,Y,I,H,J
+F7,6,T,G,B,N,M,K,O,9,F8
+F6,5,R,F,V,space,<,L,P,0,F9
+F5,4,E,D,C,>,;,F10
+F4,3,W,S,X,RAlt,FN,?,',[,-,F11
+F3,2,Q,A,Z,Alt,RCtrl,RShift,enter,|,back,F12
+

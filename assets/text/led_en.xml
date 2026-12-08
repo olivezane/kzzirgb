@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<config>
+		<tc_led_mode1>Neon_Stream</tc_led_mode1>
+		<tc_led_mode2>Ripples Shining</tc_led_mode2>
+		<tc_led_mode3>Rotating Windmill</tc_led_mode3>
+		<tc_led_mode4>Sine Wave</tc_led_mode4>
+		<tc_led_mode5>Rainbow Roulette</tc_led_mode5>
+		<tc_led_mode6>Stars Twinkle</tc_led_mode6>
+		<tc_led_mode7>Layer Upon Layer</tc_led_mode7>
+		<tc_led_mode8>Rich And Honored</tc_led_mode8>
+		<tc_led_mode9>Marquee Effect</tc_led_mode9>
+		<tc_led_mode10>Rotating Storm</tc_led_mode10>
+		<tc_led_mode11>Serpentine Horse Race</tc_led_mode11>
+		<tc_led_mode12>Retro_Snake</tc_led_mode12>
+		<tc_led_mode13>Diagonal Transformation</tc_led_mode13>
+		<tc_led_mode14>Customize</tc_led_mode14>
+		<tc_led_mode15>Ambilight</tc_led_mode15>
+		<tc_led_mode16>Streamer</tc_led_mode16>
+		<tc_led_mode17>Steady</tc_led_mode17>
+		<tc_led_mode18>Breathing</tc_led_mode18>
+		<tc_led_mode19>Neon</tc_led_mode19>
+		<tc_led_mode20>Shadow_Disappear</tc_led_mode20>
+		<tc_led_mode21>Flash Away</tc_led_mode21>
+
+		<tc_led1>Steady</tc_led1>
+		<tc_led2>Customize</tc_led2>
+		<tc_led3>Breathing</tc_led3>
+		<tc_led4>Press and destroy</tc_led4>
+		<tc_led5>Neon_Stream</tc_led5>
+		<tc_led6>Streamer</tc_led6>
+		<tc_led7>Ambilight</tc_led7>
+		<tc_led8>Dripping ripples</tc_led8>
+		<tc_led9>Brilliant point</tc_led9>
+		<tc_led10>Flash Away</tc_led10>
+		<tc_led11>Shadow_Disappear</tc_led11>
+		<tc_led12>Ripples Shining</tc_led12>
+		<tc_led13>Rich And Honored</tc_led13>
+		<tc_led14>Marquee Effect</tc_led14>
+		<tc_led15>Rotating Storm</tc_led15>
+		<tc_led16>Serpentine Horse Race</tc_led16>
+		<tc_led17>Stars Twinkle</tc_led17>
+		<tc_led18>Retro_Snake</tc_led18>
+		<tc_led19>Diagonal Transformation</tc_led19>
+		<tc_led20>Sine Wave</tc_led20>
+
+		<tc_eft1>Fixed_on</tc_eft1>
+		<tc_eft2>Respire</tc_eft2>
+		<tc_eft3>Rainbow</tc_eft3>
+		<tc_eft4>Flash_away</tc_eft4>
+		<tc_eft5>Raindrops</tc_eft5>
+		<tc_eft6>Rainbow_wheel</tc_eft6>
+		<tc_eft7>Ripples_shining</tc_eft7>
+		<tc_eft8>Stars_twinkle</tc_eft8>
+		<tc_eft9>Shadow_disappear</tc_eft9>
+		<tc_eft10>Retro_snake</tc_eft10>
+		<tc_eft11>Neon_stream</tc_eft11>
+		<tc_eft12>Reaction</tc_eft12>
+		<tc_eft13>Sine_wave</tc_eft13>
+		<tc_eft14>Retinue scanning</tc_eft14>
+		<tc_eft15>Rotating windmill</tc_eft15>
+		<tc_eft16>Colorful waterfall</tc_eft16>
+		<tc_eft17>Blossoming</tc_eft17>
+		<tc_eft18>Self-define</tc_eft18>
+		<tc_eft19>OFF</tc_eft19>
+	</config>
+</root>

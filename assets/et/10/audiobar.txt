@@ -1,0 +1,12 @@
+;文件必须以ansi格式保存，按键名称不区分大小写
+;本文件定义音频条，每行定义一个音频条，音频条每层之间用:分隔，组成每层的按键用,分隔
+ctrl:shift,k45:caps:tab,q:esc,1
+win,alt:z:a,s:w:2,3
+x,c:d:e,r:4
+v:f,g:t:5,6
+space:b,n:h:y,u:7
+m:j,k:i:8,9
+ralt:<,>:L:o,p:0
+app:?:;,':[:-,=
+rctrl,fn:rshift:enter:|,]:back
+
