@@ -1,0 +1,2 @@
+# KZZI RGB keyboards: let the desktop user open hidraw without sudo.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="258a", TAG+="uaccess"

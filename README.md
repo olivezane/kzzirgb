@@ -27,6 +27,12 @@ GitHub Actions（`.github/workflows/build.yml`）在推送到 main 和提交 PR 
 
 - Windows：已在 Kzzi-K75V2（PID 0253）上测试
 - macOS / Linux：能编译，未实际运行。音乐律动在 macOS 需要 ffmpeg + BlackHole，在 Linux 需要 `parec` 或 `pw-record`
+- Linux 上普通用户需要安装 udev 规则才能读写键盘，无需 `sudo`：
+
+```bash
+sudo cp resources/70-kzzirgb.rules /etc/udev/rules.d/
+sudo udevadm control --reload-rules && sudo udevadm trigger --subsystem-match=hidraw
+```
 
 ## 说明
 
